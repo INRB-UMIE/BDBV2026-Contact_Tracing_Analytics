@@ -1,0 +1,9 @@
+Quantity,Family,n,Mean (95% CrI),Median (95% CrI),95th percentile (95% CrI),dELPD (SE),converged
+Incubation period,gamma (primary),94,10.3 (8.7-12.3),8.2 (6.7-9.9),26.1 (21.7-32.3),0.0 (0.0),TRUE
+Incubation period,weibull,94,10.3 (8.6-12.1),8.3 (6.6-10.0),26.1 (22.3-32.1),-0.2 (0.6),TRUE
+Incubation period,lognormal,94,10.4 (8.8-12.8),7.7 (6.3-9.1),27.8 (22.2-37.1),-1.2 (1.9),TRUE
+Serial interval,negbinomial,112,12.3 (10.4-14.5),10.0 (8.0-12.0),34.0 (29.0-40.0),0.0 (0.0),TRUE
+Serial interval,gamma (primary),112,12.5 (10.5-14.9),10.0 (8.1-12.1),35.4 (30.1-42.7),-0.6 (9.6),TRUE
+Serial interval,weibull,112,11.9 (10.8-14.3),10.5 (8.8-12.3),29.5 (29.1-38.7),-1.8 (10.5),FALSE
+Serial interval,lognormal,112,13.6 (10.8-17.3),8.9 (7.0-11.1),44.0 (34.9-58.1),-7.9 (10.5),TRUE
+Serial interval,normal,112,12.8 (10.7-15.1),12.8 (10.7-15.1),31.7 (28.7-35.2),-13.8 (4.8),TRUE
