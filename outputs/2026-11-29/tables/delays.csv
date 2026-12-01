@@ -1,0 +1,137 @@
+delay,level,group,n,mean,median,q1,q3
+Onset → notification,National,All,10025,5.3,4.0,2.0,7.0
+Onset → notification,Province,Bas-Uele,10,6.0,5.0,3.25,8.5
+Onset → notification,Province,Haut-Uele,543,4.9,4.0,2.0,7.0
+Onset → notification,Province,Ituri,6699,5.4,4.0,2.0,7.0
+Onset → notification,Province,Nord-Kivu,2661,5.0,4.0,2.0,7.0
+Onset → notification,Province,Nord-Ubangi,5,5.6,8.0,2.0,8.0
+Onset → notification,Province,Sud-Kivu,3,10.3,1.0,1.0,15.0
+Onset → notification,Province,Sud-Ubangi,0,,,,
+Onset → notification,Province,Tshopo,104,5.6,4.5,2.0,7.0
+Onset → notification,Month,2026-04,4,31.2,29.5,28.25,32.5
+Onset → notification,Month,2026-05,507,5.3,3.0,1.0,7.0
+Onset → notification,Month,2026-06,1198,5.4,4.0,2.0,7.0
+Onset → notification,Month,2026-07,1714,5.8,5.0,2.0,7.0
+Onset → notification,Month,2026-08,2008,5.4,4.0,2.0,7.0
+Onset → notification,Month,2026-09,1848,5.1,4.0,2.0,7.0
+Onset → notification,Month,2026-10,1679,4.9,4.0,2.0,7.0
+Onset → notification,Month,2026-11,1067,4.6,4.0,2.0,7.0
+Notification → sample,National,All,11533,3.3,1.0,0.0,3.0
+Notification → sample,Province,Bas-Uele,12,1.5,0.0,0.0,1.5
+Notification → sample,Province,Haut-Uele,559,4.7,1.0,0.0,9.0
+Notification → sample,Province,Ituri,7774,4.2,1.0,0.0,6.0
+Notification → sample,Province,Nord-Kivu,3068,1.0,0.0,0.0,0.0
+Notification → sample,Province,Nord-Ubangi,10,1.9,0.5,0.0,1.0
+Notification → sample,Province,Sud-Kivu,2,2.5,2.5,1.25,3.75
+Notification → sample,Province,Sud-Ubangi,1,0.0,0.0,0.0,0.0
+Notification → sample,Province,Tshopo,107,1.1,0.0,0.0,1.0
+Notification → sample,Month,2026-04,4,0.5,0.0,0.0,0.5
+Notification → sample,Month,2026-05,452,5.0,0.0,0.0,4.0
+Notification → sample,Month,2026-06,1383,4.5,1.0,0.0,6.0
+Notification → sample,Month,2026-07,1981,4.2,1.0,0.0,5.0
+Notification → sample,Month,2026-08,2263,3.8,1.0,0.0,5.0
+Notification → sample,Month,2026-09,2052,3.0,0.0,0.0,3.0
+Notification → sample,Month,2026-10,1969,2.5,0.0,0.0,2.0
+Notification → sample,Month,2026-11,1429,1.6,0.0,0.0,1.0
+Sample → lab result,National,All,12078,0.8,0.0,0.0,1.0
+Sample → lab result,Province,Bas-Uele,12,1.8,1.0,0.75,2.0
+Sample → lab result,Province,Haut-Uele,568,1.4,1.0,0.0,1.0
+Sample → lab result,Province,Ituri,8117,0.7,0.0,0.0,1.0
+Sample → lab result,Province,Nord-Kivu,3253,1.1,1.0,0.0,1.0
+Sample → lab result,Province,Nord-Ubangi,10,2.9,3.0,2.25,3.0
+Sample → lab result,Province,Sud-Kivu,3,3.0,1.0,1.0,4.0
+Sample → lab result,Province,Sud-Ubangi,2,15.5,15.5,7.75,23.25
+Sample → lab result,Province,Tshopo,113,1.0,0.0,0.0,0.0
+Sample → lab result,Month,2026-04,6,3.3,1.0,0.25,2.5
+Sample → lab result,Month,2026-05,515,2.6,1.0,0.0,3.0
+Sample → lab result,Month,2026-06,1456,1.0,0.0,0.0,1.0
+Sample → lab result,Month,2026-07,2063,0.7,0.0,0.0,1.0
+Sample → lab result,Month,2026-08,2366,0.7,0.0,0.0,1.0
+Sample → lab result,Month,2026-09,2127,0.8,0.0,0.0,1.0
+Sample → lab result,Month,2026-10,2042,0.8,0.0,0.0,1.0
+Sample → lab result,Month,2026-11,1502,0.6,0.0,0.0,1.0
+Onset → sample,National,All,9997,8.4,6.0,3.0,12.0
+Onset → sample,Province,Bas-Uele,10,7.0,7.5,3.25,10.75
+Onset → sample,Province,Haut-Uele,541,9.5,8.0,4.0,14.0
+Onset → sample,Province,Ituri,6681,9.4,7.0,3.0,14.0
+Onset → sample,Province,Nord-Kivu,2649,5.8,5.0,2.0,7.0
+Onset → sample,Province,Nord-Ubangi,5,6.2,8.0,2.0,10.0
+Onset → sample,Province,Sud-Kivu,3,11.7,6.0,3.0,17.5
+Onset → sample,Province,Sud-Ubangi,0,,,,
+Onset → sample,Province,Tshopo,108,6.2,5.5,3.0,8.0
+Onset → sample,Month,2026-04,4,29.5,27.5,25.25,31.75
+Onset → sample,Month,2026-05,479,9.0,5.0,1.0,13.0
+Onset → sample,Month,2026-06,1191,9.7,7.0,3.0,14.0
+Onset → sample,Month,2026-07,1714,9.7,7.0,3.0,14.0
+Onset → sample,Month,2026-08,2004,9.1,7.0,3.0,13.0
+Onset → sample,Month,2026-09,1847,7.8,6.0,3.0,11.0
+Onset → sample,Month,2026-10,1683,7.4,6.0,3.0,11.0
+Onset → sample,Month,2026-11,1075,6.3,5.0,3.0,9.0
+Onset → lab result,National,All,10008,9.1,7.0,4.0,12.0
+Onset → lab result,Province,Bas-Uele,11,9.3,11.0,8.0,12.0
+Onset → lab result,Province,Haut-Uele,525,10.3,9.0,5.0,14.0
+Onset → lab result,Province,Ituri,6704,10.0,8.0,4.0,14.0
+Onset → lab result,Province,Nord-Kivu,2652,6.6,5.0,3.0,8.0
+Onset → lab result,Province,Nord-Ubangi,5,8.8,10.0,5.0,12.0
+Onset → lab result,Province,Sud-Kivu,3,14.7,7.0,7.0,18.5
+Onset → lab result,Province,Sud-Ubangi,0,,,,
+Onset → lab result,Province,Tshopo,108,7.1,6.0,3.0,9.0
+Onset → lab result,Month,2026-04,4,34.5,34.0,29.25,39.25
+Onset → lab result,Month,2026-05,493,10.9,8.0,4.0,14.0
+Onset → lab result,Month,2026-06,1190,10.4,8.0,4.0,15.0
+Onset → lab result,Month,2026-07,1716,10.3,8.0,4.0,15.0
+Onset → lab result,Month,2026-08,2010,9.6,8.0,4.0,13.0
+Onset → lab result,Month,2026-09,1840,8.4,7.0,4.0,11.0
+Onset → lab result,Month,2026-10,1678,7.9,7.0,3.0,11.0
+Onset → lab result,Month,2026-11,1077,6.8,6.0,3.0,9.0
+Notification → first contacts listed,National,All,1705,6.0,3.0,0.0,8.0
+Notification → first contacts listed,Province,Bas-Uele,9,7.3,5.0,1.0,6.0
+Notification → first contacts listed,Province,Haut-Uele,221,7.3,3.0,1.0,9.0
+Notification → first contacts listed,Province,Ituri,1163,7.0,4.0,1.0,10.0
+Notification → first contacts listed,Province,Nord-Kivu,220,2.3,2.0,0.0,3.0
+Notification → first contacts listed,Province,Nord-Ubangi,0,,,,
+Notification → first contacts listed,Province,Sud-Kivu,1,-17.0,-17.0,-17.0,-17.0
+Notification → first contacts listed,Province,Sud-Ubangi,0,,,,
+Notification → first contacts listed,Province,Tshopo,91,0.4,1.0,0.0,3.0
+Notification → first contacts listed,Month,2026-04,2,8.5,8.5,-4.25,21.25
+Notification → first contacts listed,Month,2026-05,98,14.1,14.5,2.0,22.75
+Notification → first contacts listed,Month,2026-06,190,8.8,6.0,2.0,12.75
+Notification → first contacts listed,Month,2026-07,252,8.3,5.0,1.0,13.0
+Notification → first contacts listed,Month,2026-08,334,6.2,3.0,0.25,8.0
+Notification → first contacts listed,Month,2026-09,354,4.8,2.0,1.0,5.0
+Notification → first contacts listed,Month,2026-10,369,3.0,2.0,0.0,5.0
+Notification → first contacts listed,Month,2026-11,106,2.4,1.5,0.0,4.0
+Onset → first contacts listed,National,All,1496,11.1,9.0,5.0,15.0
+Onset → first contacts listed,Province,Bas-Uele,6,5.8,9.0,5.25,12.75
+Onset → first contacts listed,Province,Haut-Uele,204,12.0,9.0,5.0,16.0
+Onset → first contacts listed,Province,Ituri,1024,11.8,9.0,5.0,16.0
+Onset → first contacts listed,Province,Nord-Kivu,173,8.2,7.0,5.0,10.0
+Onset → first contacts listed,Province,Nord-Ubangi,0,,,,
+Onset → first contacts listed,Province,Sud-Kivu,1,12.0,12.0,12.0,12.0
+Onset → first contacts listed,Province,Sud-Ubangi,0,,,,
+Onset → first contacts listed,Province,Tshopo,88,6.0,6.0,3.0,9.0
+Onset → first contacts listed,Month,2026-04,2,36.0,36.0,24.0,48.0
+Onset → first contacts listed,Month,2026-05,96,18.5,18.0,8.0,27.0
+Onset → first contacts listed,Month,2026-06,168,13.1,11.0,6.0,18.0
+Onset → first contacts listed,Month,2026-07,225,14.0,13.0,6.0,19.0
+Onset → first contacts listed,Month,2026-08,287,11.0,8.0,5.0,14.0
+Onset → first contacts listed,Month,2026-09,313,9.7,7.0,5.0,12.0
+Onset → first contacts listed,Month,2026-10,312,8.1,7.0,4.0,11.0
+Onset → first contacts listed,Month,2026-11,93,6.8,6.0,4.0,9.0
+Onset → hospital admission,National,All,3208,6.0,5.0,2.0,7.0
+Onset → hospital admission,Province,Bas-Uele,0,,,,
+Onset → hospital admission,Province,Haut-Uele,145,7.7,5.0,2.0,9.0
+Onset → hospital admission,Province,Ituri,2725,6.0,5.0,3.0,7.0
+Onset → hospital admission,Province,Nord-Kivu,240,4.9,3.0,1.0,7.0
+Onset → hospital admission,Province,Nord-Ubangi,1,10.0,10.0,10.0,10.0
+Onset → hospital admission,Province,Sud-Kivu,2,8.5,8.5,5.75,11.25
+Onset → hospital admission,Province,Sud-Ubangi,0,,,,
+Onset → hospital admission,Province,Tshopo,95,6.1,5.0,2.0,7.0
+Onset → hospital admission,Month,2026-04,2,20.0,20.0,17.0,23.0
+Onset → hospital admission,Month,2026-05,146,7.2,5.0,2.0,10.0
+Onset → hospital admission,Month,2026-06,507,6.2,5.0,3.0,7.0
+Onset → hospital admission,Month,2026-07,686,6.3,5.0,3.0,7.0
+Onset → hospital admission,Month,2026-08,742,6.0,4.0,2.0,7.0
+Onset → hospital admission,Month,2026-09,563,5.8,4.0,2.0,7.0
+Onset → hospital admission,Month,2026-10,407,5.4,4.0,2.0,7.0
+Onset → hospital admission,Month,2026-11,155,5.1,5.0,3.0,7.0

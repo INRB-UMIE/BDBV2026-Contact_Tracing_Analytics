@@ -1,0 +1,14 @@
+{
+  "code_repo": "INRB-UMIE/BDBV2026-Contact_Tracing_Analytics",
+  "commit": "bae9df7daeae83739678c8b027165b97020b9671",
+  "requested_ref": "bae9df7daeae83739678c8b027165b97020b9671",
+  "data_cut": "2026-11-29",
+  "data_repo_commit": "ace32fbb0befc2e2f620ec0fa943de271c926a46",
+  "public_data_commit": "980c73efbd72b685ce80207b3a708ef2e0459061",
+  "inputs": {
+    "linelist_sha256": "cd49745bd2909d916878f29f92d39074b3c06fb0cd09c4d41a799b2f7d29bb41",
+    "contact_tracing_sha256": "093851ef47cb29c49cf651bfa52efc9ad7e0a2e34afaa0e393e853ba068366cf"
+  },
+  "recorded_at": "2026-12-01T10:10:03Z",
+  "workflow_run": "https://github.com/INRB-UMIE/BDBV2026-Processed_Sensitive_Data/actions/runs/46607966291"
+}
