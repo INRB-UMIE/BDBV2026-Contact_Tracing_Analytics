@@ -3,12 +3,12 @@
   "commit": "bae9df7daeae83739678c8b027165b97020b9671",
   "requested_ref": "bae9df7daeae83739678c8b027165b97020b9671",
   "data_cut": "2026-12-01",
-  "data_repo_commit": "f40e57a9d2c0fd8f5d3857b7e77eb7a111d05f51",
+  "data_repo_commit": "0d4ed93753a54e8fdd5b264b29a20d8a59c2ca93",
   "public_data_commit": "980c73efbd72b685ce80207b3a708ef2e0459061",
   "inputs": {
-    "linelist_sha256": "7f3fa7c9c6e03559515f868c4709ffd198d04f5d596aaf72542c2e9b0f93c459",
-    "contact_tracing_sha256": "77571930631a644e07d958690af67513fecaeb1382bac4d38f518b64197408ca"
+    "linelist_sha256": "e8477608490930b50cf7d1ae98912e4372e8612b5d938a8e3fcdc32b81266937",
+    "contact_tracing_sha256": "6e9e8a9d2b394925e0e3e14882e5e333245b31513d5570b96aac050fdc815ea2"
   },
-  "recorded_at": "2026-12-01T19:09:11Z",
-  "workflow_run": "https://github.com/INRB-UMIE/BDBV2026-Processed_Sensitive_Data/actions/runs/46687983063"
+  "recorded_at": "2026-12-02T10:05:41Z",
+  "workflow_run": "https://github.com/INRB-UMIE/BDBV2026-Processed_Sensitive_Data/actions/runs/46842330121"
 }
