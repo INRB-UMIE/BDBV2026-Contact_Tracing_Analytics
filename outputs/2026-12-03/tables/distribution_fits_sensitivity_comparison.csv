@@ -1,0 +1,91 @@
+quantity,role,analysis,family,n,stat,est,lo,hi,elpd_diff,se_diff
+Serial interval,Main,si_main,negbinomial,102,Mean,12.52,10.46,14.89,0,0
+Serial interval,Main,si_main,negbinomial,102,Median,10,8,13,0,0
+Serial interval,Main,si_main,negbinomial,102,95th percentile,34,29,41,0,0
+Serial interval,Main,si_main,gamma,102,Mean,12.61,10.35,15.2,-0.6,9.71
+Serial interval,Main,si_main,gamma,102,Median,10.07,7.95,12.32,-0.6,9.71
+Serial interval,Main,si_main,gamma,102,95th percentile,35.75,30.16,43.18,-0.6,9.71
+Serial interval,Main,si_main,lognormal,102,Mean,13.53,10.79,17.45,-7.29,10.22
+Serial interval,Main,si_main,lognormal,102,Median,8.94,6.93,11.36,-7.29,10.22
+Serial interval,Main,si_main,lognormal,102,95th percentile,43.83,34.55,58.32,-7.29,10.22
+Serial interval,Main,si_main,normal,102,Mean,13.02,10.81,15.27,-12.37,4.68
+Serial interval,Main,si_main,normal,102,Median,13.02,10.81,15.27,-12.37,4.68
+Serial interval,Main,si_main,normal,102,95th percentile,31.92,28.78,35.72,-12.37,4.68
+Serial interval,"S1: no cut-off, no negatives",si_s1,negbinomial,89,Mean,14.69,12.8,16.99,0,0
+Serial interval,"S1: no cut-off, no negatives",si_s1,negbinomial,89,Median,13,11,15,0,0
+Serial interval,"S1: no cut-off, no negatives",si_s1,negbinomial,89,95th percentile,33,29,40,0,0
+Serial interval,"S1: no cut-off, no negatives",si_s1,gamma,89,Mean,14.76,12.8,17.12,-0.55,10.69
+Serial interval,"S1: no cut-off, no negatives",si_s1,gamma,89,Median,12.42,10.57,14.45,-0.55,10.69
+Serial interval,"S1: no cut-off, no negatives",si_s1,gamma,89,95th percentile,34.81,29.77,42.08,-0.55,10.69
+Serial interval,"S1: no cut-off, no negatives",si_s1,weibull,89,Mean,14.81,12.89,17.08,-1.55,10.41
+Serial interval,"S1: no cut-off, no negatives",si_s1,weibull,89,Median,12.72,10.73,14.89,-1.55,10.41
+Serial interval,"S1: no cut-off, no negatives",si_s1,weibull,89,95th percentile,34.48,29.88,41.16,-1.55,10.41
+Serial interval,"S1: no cut-off, no negatives",si_s1,lognormal,89,Mean,15.32,12.94,18.74,-4.79,12.24
+Serial interval,"S1: no cut-off, no negatives",si_s1,lognormal,89,Median,11.44,9.81,13.31,-4.79,12.24
+Serial interval,"S1: no cut-off, no negatives",si_s1,lognormal,89,95th percentile,40.24,31.95,53.7,-4.79,12.24
+Serial interval,"S2: no cut-off, negatives",si_s2,negbinomial,102,Mean,12.52,10.46,14.89,0,0
+Serial interval,"S2: no cut-off, negatives",si_s2,negbinomial,102,Median,10,8,13,0,0
+Serial interval,"S2: no cut-off, negatives",si_s2,negbinomial,102,95th percentile,34,29,41,0,0
+Serial interval,"S2: no cut-off, negatives",si_s2,gamma,102,Mean,12.61,10.35,15.2,-0.6,9.71
+Serial interval,"S2: no cut-off, negatives",si_s2,gamma,102,Median,10.07,7.95,12.32,-0.6,9.71
+Serial interval,"S2: no cut-off, negatives",si_s2,gamma,102,95th percentile,35.75,30.16,43.18,-0.6,9.71
+Serial interval,"S2: no cut-off, negatives",si_s2,lognormal,102,Mean,13.53,10.79,17.45,-7.29,10.22
+Serial interval,"S2: no cut-off, negatives",si_s2,lognormal,102,Median,8.94,6.93,11.36,-7.29,10.22
+Serial interval,"S2: no cut-off, negatives",si_s2,lognormal,102,95th percentile,43.83,34.55,58.32,-7.29,10.22
+Serial interval,"S2: no cut-off, negatives",si_s2,normal,102,Mean,13.02,10.81,15.27,-12.37,4.68
+Serial interval,"S2: no cut-off, negatives",si_s2,normal,102,Median,13.02,10.81,15.27,-12.37,4.68
+Serial interval,"S2: no cut-off, negatives",si_s2,normal,102,95th percentile,31.92,28.78,35.72,-12.37,4.68
+Serial interval,"S3: cut-off, no negatives",si_s3,negbinomial,89,Mean,14.69,12.8,16.99,0,0
+Serial interval,"S3: cut-off, no negatives",si_s3,negbinomial,89,Median,13,11,15,0,0
+Serial interval,"S3: cut-off, no negatives",si_s3,negbinomial,89,95th percentile,33,29,40,0,0
+Serial interval,"S3: cut-off, no negatives",si_s3,gamma,89,Mean,14.76,12.8,17.12,-0.55,10.69
+Serial interval,"S3: cut-off, no negatives",si_s3,gamma,89,Median,12.42,10.57,14.45,-0.55,10.69
+Serial interval,"S3: cut-off, no negatives",si_s3,gamma,89,95th percentile,34.81,29.77,42.08,-0.55,10.69
+Serial interval,"S3: cut-off, no negatives",si_s3,weibull,89,Mean,14.81,12.89,17.08,-1.55,10.41
+Serial interval,"S3: cut-off, no negatives",si_s3,weibull,89,Median,12.72,10.73,14.89,-1.55,10.41
+Serial interval,"S3: cut-off, no negatives",si_s3,weibull,89,95th percentile,34.48,29.88,41.16,-1.55,10.41
+Serial interval,"S3: cut-off, no negatives",si_s3,lognormal,89,Mean,15.32,12.94,18.74,-4.79,12.24
+Serial interval,"S3: cut-off, no negatives",si_s3,lognormal,89,Median,11.44,9.81,13.31,-4.79,12.24
+Serial interval,"S3: cut-off, no negatives",si_s3,lognormal,89,95th percentile,40.24,31.95,53.7,-4.79,12.24
+Incubation period,Main,inc_main,gamma,85,Mean,10.31,8.71,12.25,0,0
+Incubation period,Main,inc_main,gamma,85,Median,8.34,6.76,10.03,0,0
+Incubation period,Main,inc_main,gamma,85,95th percentile,25.9,21.54,32.29,0,0
+Incubation period,Main,inc_main,weibull,85,Mean,10.33,8.64,12.25,-0.19,0.57
+Incubation period,Main,inc_main,weibull,85,Median,8.45,6.7,10.29,-0.19,0.57
+Incubation period,Main,inc_main,weibull,85,95th percentile,25.81,21.62,32.11,-0.19,0.57
+Incubation period,Main,inc_main,lognormal,85,Mean,10.49,8.72,13.01,-1.75,1.88
+Incubation period,Main,inc_main,lognormal,85,Median,7.76,6.37,9.29,-1.75,1.88
+Incubation period,Main,inc_main,lognormal,85,95th percentile,27.62,21.48,37.84,-1.75,1.88
+Incubation period,"S1: last exposure, cut-off",inc_s1,gamma,64,Mean,9.92,8.17,12.3,0,0
+Incubation period,"S1: last exposure, cut-off",inc_s1,gamma,64,Median,7.79,6.21,9.63,0,0
+Incubation period,"S1: last exposure, cut-off",inc_s1,gamma,64,95th percentile,25.95,21.14,33.66,0,0
+Incubation period,"S1: last exposure, cut-off",inc_s1,weibull,64,Mean,9.98,8.17,12.38,-0.35,0.38
+Incubation period,"S1: last exposure, cut-off",inc_s1,weibull,64,Median,7.95,6.22,9.96,-0.35,0.38
+Incubation period,"S1: last exposure, cut-off",inc_s1,weibull,64,95th percentile,25.78,20.95,33.41,-0.35,0.38
+Incubation period,"S1: last exposure, cut-off",inc_s1,negbinomial,64,Mean,9.87,8.2,11.88,-1.27,9.17
+Incubation period,"S1: last exposure, cut-off",inc_s1,negbinomial,64,Median,8,7,10,-1.27,9.17
+Incubation period,"S1: last exposure, cut-off",inc_s1,negbinomial,64,95th percentile,25,20,31,-1.27,9.17
+Incubation period,"S1: last exposure, cut-off",inc_s1,lognormal,64,Mean,10.3,8.14,13.99,-1.97,1.59
+Incubation period,"S1: last exposure, cut-off",inc_s1,lognormal,64,Median,6.9,5.51,8.71,-1.97,1.59
+Incubation period,"S1: last exposure, cut-off",inc_s1,lognormal,64,95th percentile,29.93,22.04,44.51,-1.97,1.59
+Incubation period,"S2: uniform window, no cut-off",inc_s2,gamma,85,Mean,10.31,8.71,12.25,0,0
+Incubation period,"S2: uniform window, no cut-off",inc_s2,gamma,85,Median,8.34,6.76,10.03,0,0
+Incubation period,"S2: uniform window, no cut-off",inc_s2,gamma,85,95th percentile,25.9,21.54,32.29,0,0
+Incubation period,"S2: uniform window, no cut-off",inc_s2,weibull,85,Mean,10.33,8.64,12.25,-0.19,0.57
+Incubation period,"S2: uniform window, no cut-off",inc_s2,weibull,85,Median,8.45,6.7,10.29,-0.19,0.57
+Incubation period,"S2: uniform window, no cut-off",inc_s2,weibull,85,95th percentile,25.81,21.62,32.11,-0.19,0.57
+Incubation period,"S2: uniform window, no cut-off",inc_s2,lognormal,85,Mean,10.49,8.72,13.01,-1.75,1.88
+Incubation period,"S2: uniform window, no cut-off",inc_s2,lognormal,85,Median,7.76,6.37,9.29,-1.75,1.88
+Incubation period,"S2: uniform window, no cut-off",inc_s2,lognormal,85,95th percentile,27.62,21.48,37.84,-1.75,1.88
+Incubation period,"S3: last exposure, no cut-off",inc_s3,gamma,68,Mean,9.69,8,12.04,0,0
+Incubation period,"S3: last exposure, no cut-off",inc_s3,gamma,68,Median,7.63,6.06,9.41,0,0
+Incubation period,"S3: last exposure, no cut-off",inc_s3,gamma,68,95th percentile,25.24,20.49,32.55,0,0
+Incubation period,"S3: last exposure, no cut-off",inc_s3,weibull,68,Mean,9.73,8.09,11.92,-0.35,0.43
+Incubation period,"S3: last exposure, no cut-off",inc_s3,weibull,68,Median,7.79,6.17,9.62,-0.35,0.43
+Incubation period,"S3: last exposure, no cut-off",inc_s3,weibull,68,95th percentile,25.11,20.75,31.92,-0.35,0.43
+Incubation period,"S3: last exposure, no cut-off",inc_s3,lognormal,68,Mean,10.03,8.01,13.14,-1.39,1.67
+Incubation period,"S3: last exposure, no cut-off",inc_s3,lognormal,68,Median,6.79,5.46,8.41,-1.39,1.67
+Incubation period,"S3: last exposure, no cut-off",inc_s3,lognormal,68,95th percentile,28.83,21.76,41.17,-1.39,1.67
+Incubation period,"S3: last exposure, no cut-off",inc_s3,negbinomial,68,Mean,9.68,8.02,11.71,-1.43,9.52
+Incubation period,"S3: last exposure, no cut-off",inc_s3,negbinomial,68,Median,8,6,10,-1.43,9.52
+Incubation period,"S3: last exposure, no cut-off",inc_s3,negbinomial,68,95th percentile,24,20,30,-1.43,9.52

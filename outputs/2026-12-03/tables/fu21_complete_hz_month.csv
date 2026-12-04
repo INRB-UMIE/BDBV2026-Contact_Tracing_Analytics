@@ -1,0 +1,182 @@
+src_province,src_health_zone,lc_month,n,k
+Bas-Uele,Buta,2026-08,61,34
+Bas-Uele,Ganga,2026-08,10,10
+Bas-Uele,Ganga,2026-09,8,2
+Bas-Uele,Ganga,2026-10,302,1
+Bas-Uele,Viadana,2026-08,21,21
+Bas-Uele,Viadana,2026-09,144,144
+Haut-Uele,Boma Mangbetu,2026-08,15,2
+Haut-Uele,Boma Mangbetu,2026-09,99,1
+Haut-Uele,Boma Mangbetu,2026-10,54,1
+Haut-Uele,Dungu,2026-09,10,8
+Haut-Uele,Gombari,2026-08,3,2
+Haut-Uele,Isiro,2026-07,4,3
+Haut-Uele,Isiro,2026-08,174,115
+Haut-Uele,Isiro,2026-09,753,30
+Haut-Uele,Isiro,2026-10,224,0
+Haut-Uele,Pawa,2026-07,1,1
+Haut-Uele,Pawa,2026-08,83,74
+Haut-Uele,Pawa,2026-09,79,48
+Haut-Uele,Pawa,2026-10,11,0
+Haut-Uele,Rungu,2026-10,2,0
+Haut-Uele,Wamba,2026-07,47,33
+Haut-Uele,Wamba,2026-08,268,134
+Haut-Uele,Wamba,2026-09,484,84
+Haut-Uele,Wamba,2026-10,103,0
+Ituri,Ariwara,2026-06,1,1
+Ituri,Ariwara,2026-07,32,29
+Ituri,Ariwara,2026-08,67,65
+Ituri,Aru,2026-05,19,17
+Ituri,Aru,2026-06,8,7
+Ituri,Aru,2026-08,3,3
+Ituri,Aru,2026-09,6,5
+Ituri,Aru,2026-10,37,5
+Ituri,Aungba,2026-05,3,2
+Ituri,Aungba,2026-06,8,0
+Ituri,Bambu,2026-06,17,1
+Ituri,Bambu,2026-07,55,1
+Ituri,Bambu,2026-08,90,1
+Ituri,Bambu,2026-09,10,0
+Ituri,Biringi,2026-06,8,0
+Ituri,Boga,2026-07,9,1
+Ituri,Boga,2026-08,3,1
+Ituri,Boga,2026-09,5,0
+Ituri,Bunia,2026-04,1,1
+Ituri,Bunia,2026-05,56,27
+Ituri,Bunia,2026-06,402,106
+Ituri,Bunia,2026-07,255,155
+Ituri,Bunia,2026-08,707,188
+Ituri,Bunia,2026-09,136,65
+Ituri,Bunia,2026-10,137,3
+Ituri,Damas,2026-06,3,3
+Ituri,Damas,2026-08,50,4
+Ituri,Damas,2026-09,70,0
+Ituri,Fataki,2026-08,1,0
+Ituri,Gety,2026-06,52,0
+Ituri,Kambala,2026-06,5,4
+Ituri,Kambala,2026-07,68,0
+Ituri,Kambala,2026-08,1,0
+Ituri,Kilo,2026-05,1,0
+Ituri,Kilo,2026-06,49,0
+Ituri,Kilo,2026-07,19,1
+Ituri,Kilo,2026-08,4,1
+Ituri,Kilo,2026-09,81,34
+Ituri,Kilo,2026-10,28,4
+Ituri,Komanda,2026-04,2,2
+Ituri,Komanda,2026-05,1,1
+Ituri,Komanda,2026-06,408,326
+Ituri,Komanda,2026-07,153,146
+Ituri,Komanda,2026-08,31,28
+Ituri,Komanda,2026-09,218,171
+Ituri,Komanda,2026-10,131,0
+Ituri,Lita,2026-05,41,37
+Ituri,Lita,2026-06,286,173
+Ituri,Lita,2026-07,216,166
+Ituri,Lita,2026-08,65,61
+Ituri,Lita,2026-09,84,57
+Ituri,Lita,2026-10,71,3
+Ituri,Logo,2026-05,16,0
+Ituri,Logo,2026-06,36,19
+Ituri,Logo,2026-07,28,26
+Ituri,Logo,2026-08,15,15
+Ituri,Logo,2026-09,22,11
+Ituri,Logo,2026-10,65,50
+Ituri,Lolwa,2026-06,2,1
+Ituri,Lolwa,2026-07,116,4
+Ituri,Lolwa,2026-10,107,0
+Ituri,Mahagi,2026-07,66,66
+Ituri,Mahagi,2026-08,28,28
+Ituri,Mambasa,2026-06,3,0
+Ituri,Mambasa,2026-07,28,0
+Ituri,Mambasa,2026-08,2,2
+Ituri,Mambasa,2026-09,159,91
+Ituri,Mambasa,2026-10,274,2
+Ituri,Mambasa,2026-11,1,0
+Ituri,Mandima,2026-09,5,0
+Ituri,Mangala,2026-05,17,0
+Ituri,Mangala,2026-07,12,3
+Ituri,Mangala,2026-08,25,2
+Ituri,Mangala,2026-09,119,3
+Ituri,Mangala,2026-10,82,2
+Ituri,Mongbwalu,2026-05,4,3
+Ituri,Mongbwalu,2026-06,32,23
+Ituri,Mongbwalu,2026-07,66,31
+Ituri,Mongbwalu,2026-08,84,53
+Ituri,Mongbwalu,2026-09,30,18
+Ituri,Mongbwalu,2026-10,54,16
+Ituri,Nia Nia,2026-06,74,68
+Ituri,Nia Nia,2026-07,104,96
+Ituri,Nia Nia,2026-08,55,54
+Ituri,Nia Nia,2026-09,251,143
+Ituri,Nia Nia,2026-10,271,4
+Ituri,Nizi,2026-05,1,0
+Ituri,Nizi,2026-06,110,6
+Ituri,Nizi,2026-07,219,7
+Ituri,Nizi,2026-08,647,20
+Ituri,Nizi,2026-09,674,6
+Ituri,Nizi,2026-10,375,2
+Ituri,Nyankunde,2026-05,279,46
+Ituri,Nyankunde,2026-06,561,170
+Ituri,Nyankunde,2026-07,103,85
+Ituri,Nyankunde,2026-08,122,75
+Ituri,Nyankunde,2026-09,404,346
+Ituri,Nyankunde,2026-10,57,1
+Ituri,Rwampara,2026-04,2,2
+Ituri,Rwampara,2026-05,232,52
+Ituri,Rwampara,2026-06,566,129
+Ituri,Rwampara,2026-07,862,76
+Ituri,Rwampara,2026-08,1453,232
+Ituri,Rwampara,2026-09,829,168
+Ituri,Rwampara,2026-10,905,4
+Ituri,Tchomia,2026-06,193,138
+Ituri,Tchomia,2026-07,28,24
+Ituri,Tchomia,2026-08,149,112
+Ituri,Tchomia,2026-09,114,91
+Ituri,Tchomia,2026-10,6,0
+Kasai,Bulape,2026-06,15,0
+Kasai,Bulape,2026-07,14,3
+Kasai,Bulape,2026-08,16,3
+Nord-Kivu,Beni,2026-06,78,1
+Nord-Kivu,Beni,2026-07,74,2
+Nord-Kivu,Beni,2026-08,871,104
+Nord-Kivu,Beni,2026-09,2102,14
+Nord-Kivu,Beni,2026-10,1194,1
+Nord-Kivu,Kyondo,2026-05,9,0
+Nord-Kivu,Lubero,2026-08,104,0
+Nord-Kivu,Lubero,2026-09,18,0
+Nord-Kivu,Lubero,2026-10,10,0
+Nord-Kivu,Masereka,2026-06,3,0
+Nord-Kivu,Musienene,2026-05,1,0
+Nord-Kivu,Musienene,2026-06,17,14
+Nord-Kivu,Musienene,2026-07,3,0
+Nord-Kivu,Musienene,2026-10,98,0
+Nord-Kivu,Mutwanga,2026-07,1,0
+Nord-Kivu,Vuhovi,2026-06,96,0
+Sud-Kivu,Miti Murhesa,2026-05,25,6
+Sud-Kivu,Miti Murhesa,2026-06,9,0
+Tshopo,Bafwasende,2026-08,1,1
+Tshopo,Bafwasende,2026-09,42,11
+Tshopo,Bafwasende,2026-10,51,1
+Tshopo,Kabondo,2026-08,58,55
+Tshopo,Kabondo,2026-09,74,72
+Tshopo,Kabondo,2026-10,90,2
+Tshopo,Kabondo,2026-11,1,0
+Tshopo,Lubunga (Tshopo),2026-07,10,2
+Tshopo,Makiso Kisangani,2026-06,9,3
+Tshopo,Makiso Kisangani,2026-07,85,55
+Tshopo,Makiso Kisangani,2026-08,252,60
+Tshopo,Makiso Kisangani,2026-09,401,74
+Tshopo,Makiso Kisangani,2026-10,429,7
+Tshopo,Makiso Kisangani,2026-11,3,0
+Tshopo,Mangobo,2026-06,7,5
+Tshopo,Mangobo,2026-08,18,18
+Tshopo,Mangobo,2026-09,88,47
+Tshopo,Mangobo,2026-10,251,4
+Tshopo,Tshopo,2026-07,1,1
+Tshopo,Tshopo,2026-08,20,19
+Tshopo,Tshopo,2026-09,8,6
+Tshopo,Tshopo,2026-10,135,1
+Tshopo,Wanierukula,2026-07,7,6
+Tshopo,Wanierukula,2026-08,8,4
+Tshuapa,Mompono,2026-08,1,0
+Tshuapa,Monkoto,2026-05,1,0
