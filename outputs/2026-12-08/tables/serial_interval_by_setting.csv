@@ -1,0 +1,5 @@
+setting,n_pairs,median,median_lo,median_hi,mean
+household,84,9.0,8.0,11.0,10.821428571428571
+hospital,30,13.0,9.0,15.0,13.733333333333333
+hospital - household,114,4.0,-0.5,6.5,2.9119047619047613
+other/unknown (not shown),11,,,,

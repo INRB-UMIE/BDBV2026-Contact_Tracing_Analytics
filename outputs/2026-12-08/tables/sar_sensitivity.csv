@@ -1,0 +1,5 @@
+analysis,label,n_pairs,n_sources,k,sar,wilson_lo,wilson_hi,boot_lo,boot_hi
+Main,Main: linelist + CT 'case confirmed' + CT 'case validated',34966,1795,373,1.067,0.964,1.18,0.869,1.293
+SAR-1,Excluding CT 'case validated',34966,1795,310,0.887,0.794,0.99,0.756,1.031
+SAR-5,Linelist confirmed/probable cases only,34966,1795,208,0.595,0.52,0.681,0.487,0.7
+SAR-6,"Main definition, excluding Nyankunde May-June hospital cluster",34562,1787,312,0.903,0.808,1.008,0.769,1.053
