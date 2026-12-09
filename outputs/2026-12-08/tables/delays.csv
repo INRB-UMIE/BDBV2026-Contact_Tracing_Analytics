@@ -13,13 +13,13 @@ Onset → notification,Month,2026-05,506,5.3,3.0,1.0,7.0
 Onset → notification,Month,2026-06,1200,5.4,4.0,2.0,7.0
 Onset → notification,Month,2026-07,1715,5.8,5.0,2.0,7.0
 Onset → notification,Month,2026-08,2028,5.4,4.0,2.0,7.0
-Onset → notification,Month,2026-09,1867,5.1,4.0,2.0,7.0
-Onset → notification,Month,2026-10,1707,4.9,4.0,2.0,7.0
+Onset → notification,Month,2026-09,1868,5.1,4.0,2.0,7.0
+Onset → notification,Month,2026-10,1706,4.9,4.0,2.0,7.0
 Onset → notification,Month,2026-11,1388,4.9,4.0,2.0,7.0
 Onset → notification,Month,2026-12,81,2.0,2.0,1.0,3.0
 Notification → sample,National,All,12170,3.3,1.0,0.0,3.0
 Notification → sample,Province,Bas-Uele,12,1.5,0.0,0.0,1.5
-Notification → sample,Province,Haut-Uele,572,4.7,1.0,0.0,9.0
+Notification → sample,Province,Haut-Uele,572,4.8,1.0,0.0,9.0
 Notification → sample,Province,Ituri,8038,4.2,1.0,0.0,6.0
 Notification → sample,Province,Nord-Kivu,3425,1.0,0.0,0.0,0.0
 Notification → sample,Province,Nord-Ubangi,11,2.0,1.0,0.0,1.5
@@ -31,8 +31,8 @@ Notification → sample,Month,2026-05,452,5.0,0.0,0.0,4.0
 Notification → sample,Month,2026-06,1384,4.5,1.0,0.0,6.0
 Notification → sample,Month,2026-07,1983,4.2,1.0,0.0,5.0
 Notification → sample,Month,2026-08,2284,3.8,1.0,0.0,5.0
-Notification → sample,Month,2026-09,2073,2.9,0.0,0.0,3.0
-Notification → sample,Month,2026-10,2002,2.5,0.0,0.0,2.0
+Notification → sample,Month,2026-09,2074,3.0,0.0,0.0,3.0
+Notification → sample,Month,2026-10,2001,2.5,0.0,0.0,2.0
 Notification → sample,Month,2026-11,1822,2.0,0.0,0.0,2.0
 Notification → sample,Month,2026-12,166,0.4,0.0,0.0,1.0
 Sample → lab result,National,All,12739,0.8,0.0,0.0,1.0
@@ -49,13 +49,13 @@ Sample → lab result,Month,2026-05,515,2.6,1.0,0.0,3.0
 Sample → lab result,Month,2026-06,1457,1.0,0.0,0.0,1.0
 Sample → lab result,Month,2026-07,2065,0.7,0.0,0.0,1.0
 Sample → lab result,Month,2026-08,2390,0.7,0.0,0.0,1.0
-Sample → lab result,Month,2026-09,2150,0.8,0.0,0.0,1.0
-Sample → lab result,Month,2026-10,2073,0.8,0.0,0.0,1.0
+Sample → lab result,Month,2026-09,2151,0.8,0.0,0.0,1.0
+Sample → lab result,Month,2026-10,2072,0.8,0.0,0.0,1.0
 Sample → lab result,Month,2026-11,1907,0.6,0.0,0.0,1.0
 Sample → lab result,Month,2026-12,173,0.5,0.0,0.0,1.0
 Onset → sample,National,All,10480,8.4,6.0,3.0,12.0
 Onset → sample,Province,Bas-Uele,10,7.0,7.5,3.25,10.75
-Onset → sample,Province,Haut-Uele,552,9.5,8.0,3.75,14.0
+Onset → sample,Province,Haut-Uele,552,9.6,8.0,3.75,14.0
 Onset → sample,Province,Ituri,6873,9.4,7.0,3.0,14.0
 Onset → sample,Province,Nord-Kivu,2927,5.9,5.0,2.0,8.0
 Onset → sample,Province,Nord-Ubangi,6,5.3,5.0,2.0,9.5
@@ -67,8 +67,8 @@ Onset → sample,Month,2026-05,478,9.0,5.0,1.0,13.0
 Onset → sample,Month,2026-06,1193,9.7,7.0,3.0,14.0
 Onset → sample,Month,2026-07,1715,9.7,7.0,3.0,14.0
 Onset → sample,Month,2026-08,2023,9.0,7.0,3.0,13.0
-Onset → sample,Month,2026-09,1866,7.8,6.0,3.0,11.0
-Onset → sample,Month,2026-10,1713,7.3,6.0,3.0,10.0
+Onset → sample,Month,2026-09,1867,7.8,6.0,3.0,11.0
+Onset → sample,Month,2026-10,1712,7.3,6.0,3.0,10.0
 Onset → sample,Month,2026-11,1403,7.0,6.0,3.0,10.0
 Onset → sample,Month,2026-12,85,2.2,2.0,1.0,3.0
 Onset → lab result,National,All,10491,9.0,7.0,4.0,12.0
@@ -85,8 +85,8 @@ Onset → lab result,Month,2026-05,492,10.9,8.0,4.0,14.25
 Onset → lab result,Month,2026-06,1192,10.4,8.0,4.0,15.0
 Onset → lab result,Month,2026-07,1717,10.3,8.0,4.0,15.0
 Onset → lab result,Month,2026-08,2031,9.6,8.0,4.0,13.0
-Onset → lab result,Month,2026-09,1859,8.4,7.0,4.0,11.0
-Onset → lab result,Month,2026-10,1707,7.9,6.0,3.0,11.0
+Onset → lab result,Month,2026-09,1860,8.4,7.0,4.0,11.0
+Onset → lab result,Month,2026-10,1706,7.9,6.0,3.0,11.0
 Onset → lab result,Month,2026-11,1404,7.5,7.0,4.0,10.0
 Onset → lab result,Month,2026-12,85,2.6,2.0,1.0,4.0
 Notification → first contacts listed,National,All,1871,5.9,3.0,0.0,8.0
