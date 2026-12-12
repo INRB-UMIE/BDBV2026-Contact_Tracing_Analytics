@@ -1,5 +1,5 @@
 analysis,label,n_pairs,n_sources,k,sar,wilson_lo,wilson_hi,boot_lo,boot_hi
-Main,Main: linelist + CT 'case confirmed' + CT 'case validated',37538,1913,386,1.028,0.931,1.135,0.846,1.232
-SAR-1,Excluding CT 'case validated',37538,1913,323,0.86,0.772,0.959,0.734,1.005
-SAR-5,Linelist confirmed/probable cases only,37538,1913,218,0.581,0.509,0.663,0.478,0.683
-SAR-6,"Main definition, excluding Nyankunde May-June hospital cluster",37133,1905,325,0.875,0.785,0.975,0.746,1.026
+Main,Main: linelist + CT 'case confirmed' + CT 'case validated',37538,1913,386,1.028,0.931,1.135,0.846,1.233
+SAR-1,Excluding CT 'case validated',37538,1913,323,0.86,0.772,0.959,0.735,1.003
+SAR-5,Linelist confirmed/probable cases only,37538,1913,218,0.581,0.509,0.663,0.477,0.683
+SAR-6,"Main definition, excluding Nyankunde May-June hospital cluster",37133,1905,325,0.875,0.785,0.975,0.744,1.026
