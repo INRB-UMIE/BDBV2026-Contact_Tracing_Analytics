@@ -1,0 +1,23 @@
+Section,Measure,Estimate,n,Notes
+Contact tracing coverage,Cases with >=1 contact listed,15.5% (14.9-16.2),"2,070/13,329 cases",Confirmed/probable cases appearing as a source case in the CT data
+Contact tracing coverage,Cases already a listed contact before notification,1.0% (0.9-1.2),"135/13,329 cases",
+Follow-up coverage,Contacts fully followed up (to day 21 of follow-up),32.2% (29.4-35.3),"14,087/43,709 contacts",Closed windows: first follow-up on/before data cut - 21 d. CI: bootstrap by source case (Wilson 31.8-32.7)
+Secondary attack rate,Overall SAR,1.0% (0.8-1.2),"387/38,043 contacts",Linelist confirmed/probable or CT 'case confirmed'/'case validated'. CI: bootstrap by source case (Wilson 0.9-1.1)
+Risk ratio by relationship (vs unknown),Unknown,1 (reference),"SAR 1.1% (156/13,718)",
+Risk ratio by relationship (vs unknown),Spouse,3.06 (1.54-5.34),SAR 3.5% (14/402); Wald CI 1.79-5.24,
+Risk ratio by relationship (vs unknown),Parent,2.13 (1.38-3.24),"SAR 2.4% (44/1,815); Wald CI 1.53-2.97",
+Risk ratio by relationship (vs unknown),Child,0.88 (0.47-1.47),"SAR 1.0% (35/3,506); Wald CI 0.61-1.26",
+Risk ratio by relationship (vs unknown),Sibling,0.74 (0.48-1.12),"SAR 0.8% (76/9,083); Wald CI 0.56-0.97",
+Risk ratio by relationship (vs unknown),Neighbour,0.61 (0.34-1.00),"SAR 0.7% (62/8,984); Wald CI 0.45-0.81",
+Risk ratio by relationship (vs unknown),Personnel de santé,-,SAR 0.0% (0/535),
+"Incubation period (gamma fit, days)",Mean (95% CrI),10.0 (8.5-11.8),112 pairs,
+"Incubation period (gamma fit, days)",Median (95% CrI),8.0 (6.5-9.4),,
+"Incubation period (gamma fit, days)",SD (95% CrI),8.0 (6.5-10.1),,
+"Incubation period (gamma fit, days)",95th percentile (95% CrI),25.7 (21.6-31.5),,
+"Incubation period (gamma fit, days)",Parameters,shape 1.554 (1.114-2.098); rate 0.156 (0.108-0.214),,
+"Serial interval (gamma fit, days)",Mean (95% CrI),12.8 (10.7-15.1),135 pairs,
+"Serial interval (gamma fit, days)",Median (95% CrI),10.0 (8.2-12.0),,
+"Serial interval (gamma fit, days)",SD (95% CrI),12.7 (10.8-15.1),,
+"Serial interval (gamma fit, days)",95th percentile (95% CrI),37.2 (31.7-44.0),,
+"Serial interval (gamma fit, days)",Parameters,shape 2.191 (1.738-2.727); rate 0.117 (0.089-0.150) [fitted to delay + 6],,
+Time from source-case notification to first contact follow-up,Mean (days),2.1,"1,993 source cases",Median 1 (IQR 0-4); 385 negative (follow-up dated before notification); 65 outside +/-60 d excluded

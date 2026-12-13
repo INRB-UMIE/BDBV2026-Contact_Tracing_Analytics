@@ -1,0 +1,3 @@
+Quantity,Definition,n,Mean (95% CrI),Median (95% CrI),SD (95% CrI),95th percentile (95% CrI),"Gamma parameters (median, 95% CrI)",converged
+Serial interval,SI -5 to 60 d; infector onset <= 01 Nov,135,12.8 (10.7-15.1),10.0 (8.2-12.0),12.7 (10.8-15.1),37.2 (31.7-44.0),shape 2.191 (1.738-2.727); rate 0.117 (0.089-0.150)  [fitted to delay + 6],TRUE
+Incubation period,"infection uniform in [source onset, min(last exposure, onset)] (= last exposure if before source onset); infector onset <= 01 Nov",112,10.0 (8.5-11.8),8.0 (6.5-9.4),8.0 (6.5-10.1),25.7 (21.6-31.5),shape 1.554 (1.114-2.098); rate 0.156 (0.108-0.214),TRUE
