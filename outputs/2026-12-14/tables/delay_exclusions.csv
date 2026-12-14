@@ -1,0 +1,9 @@
+delay,n_both_dates,n_excluded,n_negative,n_gt60
+Onset → notification,11012,167,160,7
+Notification → sample,13267,668,630,38
+Sample → lab result,13187,7,0,7
+Onset → sample,10997,169,122,47
+Onset → lab result,10940,97,43,54
+Notification → first contacts listed,2085,43,139,41
+Onset → first contacts listed,1843,41,47,39
+Onset → hospital admission,3549,105,98,7

@@ -1,0 +1,37 @@
+definition,secondary_cases,source_cases,pct_source_cases
+Main (incl. 'case validated'),0,1714,87.58303525804803
+Main (incl. 'case validated'),1,179,9.14665304036791
+Main (incl. 'case validated'),2,40,2.043944813490036
+Main (incl. 'case validated'),3,10,0.510986203372509
+Main (incl. 'case validated'),4,4,0.20439448134900357
+Main (incl. 'case validated'),5,4,0.20439448134900357
+Main (incl. 'case validated'),6,1,0.05109862033725089
+Main (incl. 'case validated'),7,0,0.0
+Main (incl. 'case validated'),8,2,0.10219724067450178
+Main (incl. 'case validated'),9,0,0.0
+Main (incl. 'case validated'),10,0,0.0
+Main (incl. 'case validated'),11,0,0.0
+Main (incl. 'case validated'),12,1,0.05109862033725089
+Main (incl. 'case validated'),13,0,0.0
+Main (incl. 'case validated'),14,0,0.0
+Main (incl. 'case validated'),15,0,0.0
+Main (incl. 'case validated'),16,1,0.05109862033725089
+Main (incl. 'case validated'),17,1,0.05109862033725089
+Excl. 'case validated',0,1721,87.94072560040878
+Excl. 'case validated',1,179,9.14665304036791
+Excl. 'case validated',2,39,1.9928461931527848
+Excl. 'case validated',3,10,0.510986203372509
+Excl. 'case validated',4,2,0.10219724067450178
+Excl. 'case validated',5,4,0.20439448134900357
+Excl. 'case validated',6,1,0.05109862033725089
+Excl. 'case validated',7,0,0.0
+Excl. 'case validated',8,1,0.05109862033725089
+Excl. 'case validated',9,0,0.0
+Excl. 'case validated',10,0,0.0
+Excl. 'case validated',11,0,0.0
+Excl. 'case validated',12,0,0.0
+Excl. 'case validated',13,0,0.0
+Excl. 'case validated',14,0,0.0
+Excl. 'case validated',15,0,0.0
+Excl. 'case validated',16,0,0.0
+Excl. 'case validated',17,0,0.0
