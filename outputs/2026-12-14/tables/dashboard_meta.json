@@ -6,7 +6,7 @@
   "last_full_week": "2026-12-07",
   "min_cases_per_week_lines": 20,
   "min_cases_per_week_delays": 5,
-  "n_cases_contact_any_time": 256,
+  "n_cases_contact_any_time": 242,
   "fu21_contacts": 43908,
-  "fu21_complete": 14202
+  "fu21_complete": 14200
 }

@@ -61,7 +61,7 @@ Ituri,Bunia,2026-04,1,1
 Ituri,Bunia,2026-05,56,27
 Ituri,Bunia,2026-06,404,108
 Ituri,Bunia,2026-07,261,161
-Ituri,Bunia,2026-08,717,198
+Ituri,Bunia,2026-08,718,199
 Ituri,Bunia,2026-09,154,80
 Ituri,Bunia,2026-10,206,69
 Ituri,Bunia,2026-11,168,81
@@ -76,9 +76,9 @@ Ituri,Kambala,2026-06,5,4
 Ituri,Kambala,2026-07,68,0
 Ituri,Kambala,2026-08,1,0
 Ituri,Kambala,2026-11,65,55
-Ituri,Kilo,2026-05,20,1
+Ituri,Kilo,2026-05,1,0
 Ituri,Kilo,2026-06,49,0
-Ituri,Kilo,2026-07,23,2
+Ituri,Kilo,2026-07,20,2
 Ituri,Kilo,2026-08,5,1
 Ituri,Kilo,2026-09,81,34
 Ituri,Kilo,2026-10,92,8
@@ -131,16 +131,16 @@ Ituri,Mongbwalu,2026-08,84,53
 Ituri,Mongbwalu,2026-09,30,18
 Ituri,Mongbwalu,2026-10,55,16
 Ituri,Mongbwalu,2026-11,17,0
-Ituri,Nia Nia,2026-06,101,89
-Ituri,Nia Nia,2026-07,113,105
+Ituri,Nia Nia,2026-06,73,67
+Ituri,Nia Nia,2026-07,112,104
 Ituri,Nia Nia,2026-08,160,152
 Ituri,Nia Nia,2026-09,298,184
 Ituri,Nia Nia,2026-10,613,413
 Ituri,Nia Nia,2026-11,150,81
 Ituri,Nizi,2026-05,7,7
 Ituri,Nizi,2026-06,221,119
-Ituri,Nizi,2026-07,497,304
-Ituri,Nizi,2026-08,877,259
+Ituri,Nizi,2026-07,473,280
+Ituri,Nizi,2026-08,876,258
 Ituri,Nizi,2026-09,1436,861
 Ituri,Nizi,2026-10,1036,973
 Ituri,Nizi,2026-11,593,549
@@ -169,9 +169,9 @@ Kasai,Bulape,2026-07,14,3
 Kasai,Bulape,2026-08,16,3
 Nord-Kivu,Beni,2026-06,78,1
 Nord-Kivu,Beni,2026-07,74,2
-Nord-Kivu,Beni,2026-08,1030,104
+Nord-Kivu,Beni,2026-08,830,104
 Nord-Kivu,Beni,2026-09,2102,14
-Nord-Kivu,Beni,2026-10,5448,27
+Nord-Kivu,Beni,2026-10,5448,25
 Nord-Kivu,Beni,2026-11,544,0
 Nord-Kivu,Kalunguta,2026-05,9,4
 Nord-Kivu,Kalunguta,2026-06,22,12
@@ -209,12 +209,13 @@ Tshopo,Kabondo,2026-09,75,73
 Tshopo,Kabondo,2026-10,185,152
 Tshopo,Kabondo,2026-11,294,193
 Tshopo,Lubunga (Tshopo),2026-07,10,2
-Tshopo,Makiso Kisangani,2026-06,16,8
-Tshopo,Makiso Kisangani,2026-07,85,56
-Tshopo,Makiso Kisangani,2026-08,238,60
+Tshopo,Makiso Kisangani,2026-06,9,3
+Tshopo,Makiso Kisangani,2026-07,86,57
+Tshopo,Makiso Kisangani,2026-08,245,63
 Tshopo,Makiso Kisangani,2026-09,401,77
 Tshopo,Makiso Kisangani,2026-10,462,19
 Tshopo,Makiso Kisangani,2026-11,162,77
+Tshopo,Mangobo,2026-06,7,5
 Tshopo,Mangobo,2026-08,18,18
 Tshopo,Mangobo,2026-09,85,47
 Tshopo,Mangobo,2026-10,309,95
@@ -224,7 +225,7 @@ Tshopo,Tshopo,2026-08,19,18
 Tshopo,Tshopo,2026-09,8,6
 Tshopo,Tshopo,2026-10,190,103
 Tshopo,Tshopo,2026-11,125,73
-Tshopo,Wanierukula,2026-07,7,6
-Tshopo,Wanierukula,2026-08,8,4
+Tshopo,Wanierukula,2026-07,6,5
+Tshopo,Wanierukula,2026-08,1,1
 Tshuapa,Mompono,2026-08,1,0
 Tshuapa,Monkoto,2026-05,1,0

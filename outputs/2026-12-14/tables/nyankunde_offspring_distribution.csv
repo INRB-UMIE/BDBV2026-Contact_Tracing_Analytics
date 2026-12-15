@@ -1,11 +1,11 @@
 definition,secondary_cases,source_cases,nyankunde_source_cases
-Main (incl. 'case validated'),0,1714,79
-Main (incl. 'case validated'),1,179,8
-Main (incl. 'case validated'),2,40,1
-Main (incl. 'case validated'),3,10,0
+Main (incl. 'case validated'),0,1650,77
+Main (incl. 'case validated'),1,174,8
+Main (incl. 'case validated'),2,37,1
+Main (incl. 'case validated'),3,9,0
 Main (incl. 'case validated'),4,4,1
 Main (incl. 'case validated'),5,4,0
-Main (incl. 'case validated'),6,1,0
+Main (incl. 'case validated'),6,0,0
 Main (incl. 'case validated'),7,0,0
 Main (incl. 'case validated'),8,2,1
 Main (incl. 'case validated'),9,0,0
@@ -17,13 +17,13 @@ Main (incl. 'case validated'),14,0,0
 Main (incl. 'case validated'),15,0,0
 Main (incl. 'case validated'),16,1,1
 Main (incl. 'case validated'),17,1,1
-Excl. 'case validated',0,1721,84
-Excl. 'case validated',1,179,9
-Excl. 'case validated',2,39,0
-Excl. 'case validated',3,10,0
+Excl. 'case validated',0,1657,82
+Excl. 'case validated',1,174,9
+Excl. 'case validated',2,36,0
+Excl. 'case validated',3,9,0
 Excl. 'case validated',4,2,0
 Excl. 'case validated',5,4,0
-Excl. 'case validated',6,1,0
+Excl. 'case validated',6,0,0
 Excl. 'case validated',7,0,0
 Excl. 'case validated',8,1,0
 Excl. 'case validated',9,0,0

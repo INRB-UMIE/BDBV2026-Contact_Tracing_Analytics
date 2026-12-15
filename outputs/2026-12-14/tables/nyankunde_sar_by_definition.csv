@@ -1,16 +1,16 @@
 group,label,n_pairs,n_sources,k,sar,wilson_lo,wilson_hi,boot_lo,boot_hi
-"Nyankunde, May-Jun",Main (incl. 'case validated'),716,44,63,8.799,6.938,11.1,2.747,15.973
-"Nyankunde, May-Jun",Excl. 'case validated',716,44,5,0.698,0.299,1.624,0.213,1.178
-"Nyankunde, May-Jun",Linelist cases only,716,44,3,0.419,0.143,1.225,0.0,0.867
-"Nyankunde, Jul-Nov",Main (incl. 'case validated'),913,52,4,0.438,0.17,1.121,0.114,0.845
-"Nyankunde, Jul-Nov",Excl. 'case validated',913,52,4,0.438,0.17,1.121,0.105,0.851
-"Nyankunde, Jul-Nov",Linelist cases only,913,52,3,0.329,0.112,0.962,0.0,0.689
-"Nyankunde cluster (hospital, May-Jun)",Main (incl. 'case validated'),405,32,61,15.062,11.907,18.873,5.072,26.932
-"Nyankunde cluster (hospital, May-Jun)",Excl. 'case validated',405,32,3,0.741,0.252,2.155,0.0,1.498
-"Nyankunde cluster (hospital, May-Jun)",Linelist cases only,405,32,2,0.494,0.136,1.782,0.0,1.092
-All other zones/periods,Main (incl. 'case validated'),37819,1949,331,0.875,0.786,0.974,0.746,1.012
-All other zones/periods,Excl. 'case validated',37819,1949,326,0.862,0.774,0.96,0.737,0.996
-All other zones/periods,Linelist cases only,37819,1949,222,0.587,0.515,0.669,0.487,0.694
-National,Main (incl. 'case validated'),38224,1957,392,1.026,0.929,1.132,0.851,1.232
-National,Excl. 'case validated',38224,1957,329,0.861,0.773,0.958,0.732,0.993
-National,Linelist cases only,38224,1957,224,0.586,0.514,0.668,0.495,0.691
+"Nyankunde, May-Jun",Main (incl. 'case validated'),703,43,63,8.962,7.067,11.302,2.929,16.293
+"Nyankunde, May-Jun",Excl. 'case validated',703,43,5,0.711,0.304,1.654,0.194,1.205
+"Nyankunde, May-Jun",Linelist cases only,703,43,3,0.427,0.145,1.247,0.0,0.909
+"Nyankunde, Jul-Nov",Main (incl. 'case validated'),866,51,4,0.462,0.18,1.182,0.116,0.886
+"Nyankunde, Jul-Nov",Excl. 'case validated',866,51,4,0.462,0.18,1.182,0.117,0.894
+"Nyankunde, Jul-Nov",Linelist cases only,866,51,3,0.346,0.118,1.014,0.0,0.69
+"Nyankunde cluster (hospital, May-Jun)",Main (incl. 'case validated'),401,31,61,15.212,12.028,19.056,4.9,27.49
+"Nyankunde cluster (hospital, May-Jun)",Excl. 'case validated',401,31,3,0.748,0.255,2.176,0.0,1.471
+"Nyankunde cluster (hospital, May-Jun)",Linelist cases only,401,31,2,0.499,0.137,1.8,0.0,1.15
+All other zones/periods,Main (incl. 'case validated'),36314,1875,311,0.856,0.767,0.957,0.729,0.997
+All other zones/periods,Excl. 'case validated',36314,1875,306,0.843,0.754,0.942,0.715,0.983
+All other zones/periods,Linelist cases only,36314,1875,206,0.567,0.495,0.65,0.474,0.67
+National,Main (incl. 'case validated'),36715,1883,372,1.013,0.916,1.121,0.823,1.224
+National,Excl. 'case validated',36715,1883,309,0.842,0.753,0.94,0.719,0.974
+National,Linelist cases only,36715,1883,208,0.567,0.495,0.649,0.476,0.674
